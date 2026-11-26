@@ -7,9 +7,10 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
-import { Card, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { PlusIcon } from "lucide-react";
+import Suspense from "@/components/layout/supense";
 
 export default function UserManagementPage() {
   return (
@@ -35,6 +36,9 @@ export default function UserManagementPage() {
             Create User
           </Button>
         </CardHeader>
+        <CardContent>
+          <Suspense isLoading={true}>hey</Suspense>
+        </CardContent>
       </Card>
     </div>
   );
