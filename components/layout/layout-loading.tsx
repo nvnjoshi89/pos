@@ -16,8 +16,8 @@ const LayoutLoading = () => {
           {[...Array(6)].map((_, i) => (
             <div
               key={i}
-              className="h-48 animate-pulse rounded-lg bg-gray-200 dark:bg-gray-8 "
-            ></div>
+              className="h-48 animate-pulse rounded-lg bg-gray-200 dark:bg-gray-800"
+            />
           ))}
         </div>
       </div>

@@ -10,7 +10,7 @@ import {
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { PlusIcon } from "lucide-react";
-import Suspense from "@/components/layout/supense";
+import Suspense from "@/components/layout/suspense";
 
 export default function UserManagementPage() {
   return (
