@@ -15,29 +15,36 @@ import Suspense from "@/components/layout/suspense";
 export default function UserManagementPage() {
   return (
     <div>
-      <Breadcrumb className="ml-4 mt-4">
-        <BreadcrumbList>
-          <BreadcrumbItem>
-            <BreadcrumbLink asChild>
-              <Link href="/">Home</Link>
-            </BreadcrumbLink>
-          </BreadcrumbItem>
-          <BreadcrumbSeparator />
-          <BreadcrumbItem>
-            <BreadcrumbPage>User Management</BreadcrumbPage>
-          </BreadcrumbItem>
-        </BreadcrumbList>
-      </Breadcrumb>
+      <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-xl font-semibold text-gray-800 dark:text-white/90">
+          User Management
+        </h2>
+        <Breadcrumb>
+          <BreadcrumbList>
+            <BreadcrumbItem>
+              <BreadcrumbLink asChild>
+                <Link href="/">Home</Link>
+              </BreadcrumbLink>
+            </BreadcrumbItem>
+            <BreadcrumbSeparator />
+            <BreadcrumbItem>
+              <BreadcrumbPage>User Management</BreadcrumbPage>
+            </BreadcrumbItem>
+          </BreadcrumbList>
+        </Breadcrumb>
+      </div>
       <Card className="ring-0">
         <CardHeader>
-          <CardTitle>User List</CardTitle>
+          {/* <CardTitle>User List</CardTitle> */}
+          <CardTitle title="User List" />
           <Button size={"default"} className="bg-blue-400 hover:bg-blue-500">
             <PlusIcon className="mr-2 size-2" />
             Create User
           </Button>
         </CardHeader>
+        <hr className="mb-4 border-grey-200 dark:border-gray-800" />
         <CardContent>
-          <Suspense isLoading={true}>hey</Suspense>
+          {/* <Suspense isLoading={true}></Suspense> */}
         </CardContent>
       </Card>
     </div>
