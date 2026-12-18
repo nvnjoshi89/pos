@@ -11,8 +11,8 @@ export default function DashboardLayout({
   return (
     <div className="min-h-screen xl:flex">
       <SidebarProvider>
+        <AppSidebar />
         <SidebarInset>
-          <AppSidebar />
           <AppHeader />
           <div className="p-4 mx-auto max-w-(--breakpoint-2xl) md:p-6">
             {children}
